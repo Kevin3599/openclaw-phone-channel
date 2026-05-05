@@ -4,6 +4,7 @@
   "description": "Twilio → OpenAI Realtime phone channel for OpenClaw",
   "main": "dist/index.js",
   "scripts": {
+    "setup": "node scripts/setup.mjs",
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
     "start": "node dist/index.js"
